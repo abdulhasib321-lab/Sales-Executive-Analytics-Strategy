@@ -1,0 +1,23 @@
+==============================================
+      EXECUTIVE DATA STRATEGY REPORT         
+==============================================
+Report Generated: 2026-01-21 21:28
+
+1. FINANCIAL HEALTH OVERVIEW
+   - Total Portfolio Revenue: $1,235,968,899.00
+   - Total Portfolio Profit:  $461,772,559.92
+   - Overall Profit Margin:   37.36%
+
+2. TOP CUSTOMER SEGMENTS (BY MONETARY VALUE)
+               recency  frequency    monetary
+customer_name                                
+Aibox Company        7        516  12641251.8
+State Ltd            8        474  12220639.2
+Pixoboo Corp         1        474  10986459.0
+Organon Corp         6        462  10955826.6
+Realbuzz Ltd         2        528  10753299.0
+
+3. STRATEGIC RECOMMENDATIONS
+   - Invest heavily in the Midwest Region due to highest efficiency.
+   - Audit Product 27 pricing due to high outlier variance.
+   - Focus on retaining top 5 Champion customers identified in RFM.

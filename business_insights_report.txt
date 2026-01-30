@@ -1,0 +1,14 @@
+EXECUTIVE SUMMARY REPORT
+------------------------
+Total Revenue: $1,235,968,899.00
+Total Profit: $461,772,559.92
+Top Region: Midwest (37.49% Margin)
+
+TOP 5 CUSTOMERS BY VALUE:
+               recency  frequency    monetary
+customer_name                                
+Aibox Company        7        516  12641251.8
+State Ltd            8        474  12220639.2
+Pixoboo Corp         1        474  10986459.0
+Organon Corp         6        462  10955826.6
+Realbuzz Ltd         2        528  10753299.0
